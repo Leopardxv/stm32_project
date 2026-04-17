@@ -1,0 +1,19 @@
+# 忽略所有视频文件
+*.mp4
+*.avi
+*.mkv
+
+# 忽略 STM32 编译生成的垃圾文件
+Debug/
+Release/
+*.bin
+*.elf
+*.hex
+*.list
+*.map
+*.o
+*.d
+
+# 忽略临时文件
+.mxproject
+*.bak
